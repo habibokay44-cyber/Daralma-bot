@@ -1,5 +1,5 @@
 {
- "nakit": 31218.094820000035,
+ "nakit": 48909.965240000034,
  "acik": [
   {
    "sym": "FRIGO",
@@ -10,20 +10,8 @@
    "stop": 2.3,
    "lot": 8303,
    "maliyet": 19116.0,
-   "son": 2.4,
+   "son": 2.33,
    "armed": true
-  },
-  {
-   "sym": "AKSA",
-   "kaynak": "Base",
-   "tarih": "2026-11-26",
-   "giris": 11.5,
-   "stop0": 11.13,
-   "stop": 11.13,
-   "lot": 1666,
-   "maliyet": 19178.16,
-   "son": 11.42,
-   "armed": false
   },
   {
    "sym": "OYLUM",
@@ -34,7 +22,7 @@
    "stop": 5.96,
    "lot": 1571,
    "maliyet": 10331.79,
-   "son": 6.65,
+   "son": 6.72,
    "armed": false
   },
   {
@@ -46,7 +34,7 @@
    "stop": 10.51,
    "lot": 1326,
    "maliyet": 14905.87,
-   "son": 11.23,
+   "son": 10.84,
    "armed": false
   }
  ],
@@ -162,6 +150,22 @@
    "cikis": 18.08,
    "kz": -934.46,
    "R": -1.02
+  },
+  {
+   "sym": "AKSA",
+   "kaynak": "Base",
+   "tarih": "2026-11-26",
+   "giris": 11.5,
+   "stop0": 11.13,
+   "stop": 11.13,
+   "lot": 1666,
+   "maliyet": 19178.16,
+   "son": 11.42,
+   "armed": false,
+   "cikis_tarihi": "2026-11-30",
+   "cikis": 10.63,
+   "kz": -1486.29,
+   "R": -2.35
   }
  ],
  "atlanan": [
