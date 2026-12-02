@@ -1,5 +1,5 @@
 {
- "nakit": 48909.965240000034,
+ "nakit": 11383.055820000041,
  "acik": [
   {
    "sym": "FRIGO",
@@ -22,7 +22,7 @@
    "stop": 5.96,
    "lot": 1571,
    "maliyet": 10331.79,
-   "son": 6.72,
+   "son": 6.7,
    "armed": false
   },
   {
@@ -34,7 +34,31 @@
    "stop": 10.51,
    "lot": 1326,
    "maliyet": 14905.87,
-   "son": 10.84,
+   "son": 11.29,
+   "armed": false
+  },
+  {
+   "sym": "OZYSR",
+   "kaynak": "Giriş",
+   "tarih": "2026-12-02",
+   "giris": 14.51,
+   "stop0": 14.47,
+   "stop": 14.47,
+   "lot": 1292,
+   "maliyet": 18765.67,
+   "son": 14.51,
+   "armed": false
+  },
+  {
+   "sym": "PKENT",
+   "kaynak": "Base",
+   "tarih": "2026-12-02",
+   "giris": 122.5,
+   "stop0": 120.3,
+   "stop": 120.3,
+   "lot": 153,
+   "maliyet": 18761.24,
+   "son": 122.5,
    "armed": false
   }
  ],
@@ -234,6 +258,18 @@
    "kaynak": "Base",
    "tarih": "2026-11-27",
    "neden": "zaten elde"
+  },
+  {
+   "sym": "EPLAS",
+   "kaynak": "Base",
+   "tarih": "2026-12-01",
+   "neden": "geç görüldü"
+  },
+  {
+   "sym": "QUICK",
+   "kaynak": "Base",
+   "tarih": "2026-12-02",
+   "neden": "5 işlem dolu"
   }
  ],
  "baslangic": "2026-11-11"

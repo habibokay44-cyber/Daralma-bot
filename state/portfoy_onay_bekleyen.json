@@ -1,12 +1,5 @@
 [
  {
-  "sym": "FRIGO",
-  "kaynak": "Base",
-  "tarih": "2026-11-24",
-  "kapanis": 2.3,
-  "dip": 2.25
- },
- {
   "sym": "AKSA",
   "kaynak": "Base",
   "tarih": "2026-11-26",
@@ -47,5 +40,19 @@
   "tarih": "2026-11-27",
   "kapanis": 11.23,
   "dip": 10.51
+ },
+ {
+  "sym": "PKENT",
+  "kaynak": "Base",
+  "tarih": "2026-12-02",
+  "kapanis": 122.5,
+  "dip": 120.3
+ },
+ {
+  "sym": "QUICK",
+  "kaynak": "Base",
+  "tarih": "2026-12-02",
+  "kapanis": 49.74,
+  "dip": 49.0
  }
 ]
