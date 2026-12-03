@@ -1,5 +1,5 @@
 {
- "nakit": 1277.3847600000518,
+ "nakit": 282.22476000005554,
  "acik": [
   {
    "sym": "FRIGO",
@@ -10,7 +10,7 @@
    "stop": 2.3,
    "lot": 8230,
    "maliyet": 18947.93,
-   "son": 2.33,
+   "son": 2.39,
    "armed": true
   },
   {
@@ -22,7 +22,7 @@
    "stop": 18.6,
    "lot": 1011,
    "maliyet": 18823.4,
-   "son": 20.18,
+   "son": 19.06,
    "armed": true
   },
   {
@@ -34,7 +34,7 @@
    "stop": 10.51,
    "lot": 1293,
    "maliyet": 14534.91,
-   "son": 11.29,
+   "son": 11.1,
    "armed": false
   },
   {
@@ -43,22 +43,22 @@
    "tarih": "2026-12-02",
    "giris": 14.51,
    "stop0": 14.47,
-   "stop": 14.47,
+   "stop": 14.51,
    "lot": 1272,
    "maliyet": 18475.18,
-   "son": 14.51,
-   "armed": false
+   "son": 14.67,
+   "armed": true
   },
   {
-   "sym": "PKENT",
+   "sym": "ENERY",
    "kaynak": "Base",
-   "tarih": "2026-12-02",
-   "giris": 122.5,
-   "stop0": 120.3,
-   "stop": 120.3,
-   "lot": 150,
-   "maliyet": 18393.37,
-   "son": 122.5,
+   "tarih": "2026-12-03",
+   "giris": 15.05,
+   "stop0": 14.91,
+   "stop": 14.91,
+   "lot": 1200,
+   "maliyet": 18078.06,
+   "son": 15.05,
    "armed": false
   }
  ],
@@ -222,6 +222,22 @@
    "cikis": 1.21,
    "kz": -1038.66,
    "R": -1.08
+  },
+  {
+   "sym": "PKENT",
+   "kaynak": "Base",
+   "tarih": "2026-12-02",
+   "giris": 122.5,
+   "stop0": 120.3,
+   "stop": 120.3,
+   "lot": 150,
+   "maliyet": 18393.37,
+   "son": 122.5,
+   "armed": false,
+   "cikis_tarihi": "2026-12-03",
+   "cikis": 114.0,
+   "kz": -1310.47,
+   "R": -3.86
   }
  ],
  "atlanan": [
@@ -374,6 +390,24 @@
    "kaynak": "Base",
    "tarih": "2026-12-02",
    "neden": "5 işlem dolu"
+  },
+  {
+   "sym": "RNPOL",
+   "kaynak": "Giriş",
+   "tarih": "2026-12-02",
+   "neden": "geç görüldü"
+  },
+  {
+   "sym": "SANFM",
+   "kaynak": "Giriş",
+   "tarih": "2026-12-02",
+   "neden": "geç görüldü"
+  },
+  {
+   "sym": "OZYSR",
+   "kaynak": "Base",
+   "tarih": "2026-12-02",
+   "neden": "geç görüldü"
   }
  ],
  "baslangic": "2026-11-09"

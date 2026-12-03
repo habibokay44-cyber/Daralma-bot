@@ -54,5 +54,12 @@
   "tarih": "2026-12-02",
   "kapanis": 49.74,
   "dip": 49.0
+ },
+ {
+  "sym": "ENERY",
+  "kaynak": "Base",
+  "tarih": "2026-12-03",
+  "kapanis": 15.05,
+  "dip": 14.91
  }
 ]
